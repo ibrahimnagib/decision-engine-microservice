@@ -1,7 +1,17 @@
 decision-engine-microservice
 ============================
 
-A lightweight Python microservice that exposes a REST API for real-time credit decisioning.
+## Live demo
+
+The service is deployed and available here:
+
+- API docs (Swagger UI): https://decision-engine-microservice.onrender.com/docs 
+- Health check: https://decision-engine-microservice.onrender.com/health
+
+You can use the "Try it out" button in the docs to send real requests without installing anything locally.
+
+
+##    A lightweight Python microservice that exposes a REST API for real-time credit decisioning.
 
 Given a credit application payload (income, requested amount, existing debt, credit score, etc.), the service:
 
